@@ -1,6 +1,10 @@
 <div align="center">
 
-# 🎪 MADNESS COMPANION
+<h1 align="center">
+  <img src="madness_companion_logo.png" width="60" align="absmiddle">
+  &nbsp; MADNESS COMPANION &nbsp;
+  <img src="madness_companion_logo.png" width="60" align="absmiddle">
+</h1>
 
 ### Dota 2 — Midway of Madness Build Assistant
 
